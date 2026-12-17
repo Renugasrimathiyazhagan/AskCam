@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+.pytest_cache/
+askcam.db
+events/*.jpg
+*.avi
+*.mp4
